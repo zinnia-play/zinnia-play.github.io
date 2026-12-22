@@ -13,9 +13,11 @@
   .price { font-size: 1.2rem; font-weight: 700; }
   .rating { display: flex; align-items: center; gap: 0.75rem; }
   .rating img { width: 64px; height: 64px; flex: none; }
+  .foot { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #ddd; color: #666; font-size: 0.9rem; }
   @media (prefers-color-scheme: dark) {
     body { background: #161616; color: #e6e6e6; }
-    .meta { color: #aaa; }
+    .meta, .foot { color: #aaa; }
+    .foot { border-color: #333; }
     a { color: #8ab4f8; }
   }
 </style>
@@ -42,7 +44,7 @@
 <p>只收信用卡（國內外的 Visa、Mastercard、JCB），由第三方支付「應援科技（Oen）」處理。信用卡卡號是在應援科技的付款頁填寫，不會經過我們。</p>
 <p>這是個人贊助，不開立發票。</p>
 
-<h2>退費政策</h2>
+<h2 id="refund">退費政策</h2>
 <p>付款後 7 天內，用付款時填的 Email 寫信到下面的客服信箱，告訴我們付款的日期和金額，我們會無條件全額退款，不用說明原因。退款會退回原本付款的信用卡，入帳時間依發卡銀行而定。超過 7 天就不能退款了。</p>
 
 <h2>你的資料</h2>
@@ -50,7 +52,7 @@
 <p>這裡沒有會員制度，不需要註冊。</p>
 
 <h2>客服</h2>
-<p>Zinnia Games：<a href="mailto:zinnia.games.tw@gmail.com">zinnia.games.tw@gmail.com</a></p>
+<p>Zinnia Games（經營者：吳易儒）<br>Email：<a href="mailto:zinnia.games.tw@gmail.com">zinnia.games.tw@gmail.com</a><br>電話：<a href="tel:+886926396640">+886-926-396-640</a></p>
 
 <h2>遊戲分級</h2>
 <div class="rating">
@@ -62,6 +64,12 @@
   <li>遊戲裡的情節是想像的，請不要模仿。</li>
   <li>遊戲免費，只有贊助作者要另外付錢。</li>
 </ul>
+
+<footer class="foot">
+  <p>Zinnia Games｜經營者 Operator：吳易儒（個人經營）<br>
+  電話 Tel：<a href="tel:+886926396640">+886-926-396-640</a>｜<a href="mailto:zinnia.games.tw@gmail.com">zinnia.games.tw@gmail.com</a><br>
+  <a href="../terms/">服務條款 Terms</a>｜<a href="../privacy/">隱私權說明 Privacy</a>｜<a href="../sponsor/#refund">退費政策 Refunds</a>｜<a href="mailto:zinnia.games.tw@gmail.com">聯絡我們 Contact</a></p>
+</footer>
 
 </body>
 </html>

@@ -17,9 +17,11 @@
   .soon { color: #666; }
   .rating { display: flex; align-items: center; gap: 0.75rem; }
   .rating img { width: 64px; height: 64px; flex: none; }
+  .foot { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #ddd; color: #666; font-size: 0.9rem; }
   @media (prefers-color-scheme: dark) {
     body { background: #161616; color: #e6e6e6; }
-    .soon { color: #aaa; }
+    .soon, .foot { color: #aaa; }
+    .foot { border-color: #333; }
     a { color: #8ab4f8; }
   }
 </style>
@@ -51,9 +53,16 @@
 <ul>
   <li><a href="sponsor/">贊助作者 · Sponsor</a></li>
   <li><a href="privacy/">隱私權說明 · Privacy</a></li>
+  <li><a href="terms/">服務條款 · Terms</a></li>
 </ul>
 
 <h2>聯絡我們 · Contact</h2>
 <p><a href="mailto:zinnia.games.tw@gmail.com">zinnia.games.tw@gmail.com</a></p>
+
+<footer class="foot">
+  <p>Zinnia Games｜經營者 Operator：吳易儒（個人經營）<br>
+  電話 Tel：<a href="tel:+886926396640">+886-926-396-640</a>｜<a href="mailto:zinnia.games.tw@gmail.com">zinnia.games.tw@gmail.com</a><br>
+  <a href="terms/">服務條款 Terms</a>｜<a href="privacy/">隱私權說明 Privacy</a>｜<a href="sponsor/#refund">退費政策 Refunds</a>｜<a href="mailto:zinnia.games.tw@gmail.com">聯絡我們 Contact</a></p>
+</footer>
 </body>
 </html>
